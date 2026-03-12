@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "ethers": "^5.7.2",
+    "html5-qrcode": "^2.3.8",
+    "qrcode.react": "^4.2.0"
+  }
+}
